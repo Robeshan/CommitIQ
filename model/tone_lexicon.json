@@ -1,0 +1,1 @@
+{"deadlock": -4.0, "fatal": -4.0, "crash": -3.5, "blocker": -3.5, "failure": -3.5, "broken": -3.0, "fail": -3.0, "bug": -2.0, "error": -2.0, "fix": 1.5, "fixed": 1.5, "clean": 1.5, "better": 2.0, "optimized": 2.0, "success": 3.0, "resolved": 2.5, "stable": 2.0, "thanks": 2.0}

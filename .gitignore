@@ -1,0 +1,14 @@
+# Ignore Python Cache
+__pycache__/
+*.pyc
+
+# Ignore the Temp Folder created by our tool
+temp_repo_analysis/
+
+# Ignore System Files
+.DS_Store
+Thumbs.db
+
+# Ignore Virtual Environments
+env/
+venv/
